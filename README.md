@@ -116,8 +116,6 @@ After processing, the application generates an Excel file:
 * Invoices
 * Any structured PDF table
 
----
-
 ## Screenshot
 
 ![Converter](https://raw.githubusercontent.com/kokoaung-da/pdf-to-excel-converter/main/pdf_to_excel_converter.png)
