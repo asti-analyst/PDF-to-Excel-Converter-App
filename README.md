@@ -123,15 +123,3 @@ After processing, the application generates an Excel file:
 ![Converter](https://raw.githubusercontent.com/kokoaung-da/pdf-to-excel-converter/main/pdf_to_excel_converter.png)
 
 ---
-
-## Contributing
-
-Contributions, feature requests, and bug reports are welcome.
-
-If you have suggestions for improvements, feel free to open an issue or submit a pull request.
-
----
-
-## ⭐ Support
-
-If you find this project useful, consider giving it a **⭐ Star** on GitHub to support future development.
